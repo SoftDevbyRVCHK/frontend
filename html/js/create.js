@@ -259,9 +259,38 @@ function move(event) {
     }
 }
 
-console.log(ids);
+
+function save(event) {
+    event.preventDefault();
+    if (event.code == 'KeyS' && event.ctrlKey)
+        for (el of ids) {
+            el = d3.select("#"+el)
+            let ang = el.attr("transform");
+            if (ang){
+                if ((parseInt(el.attr("x"))-xs) / 30 >= 15) {
+                    continue
+                 }
+                mass = ang.split("(")[1].split(',');
+                ang = parseInt(mass[0]) - 0;
+                x = parseInt(mass[1]) - 0;
+                y = parseInt(mass[2]) - 0;
+                console.log(el.attr("id"), (x-xs-15)/30-1, (y-ys-15)/30-1, ang)
+                continue
+            }
+            else
+                continue;
+            x = el.attr("x")
+            y = el.attr("y")
+            if ((parseInt(el.attr("x"))-xs) / 30 >= 15) {
+                continue
+            }
+        }
+}
+
+//console.log(ids);
 document.body.addEventListener("click", click);
 document.body.addEventListener("mousemove", move);
+document.body.addEventListener("keydown", save)
 document.body.addEventListener('contextmenu', function(event) {
   // Отменяем стандартное поведение браузера (не показываем системное контекстное меню)
   event.preventDefault();

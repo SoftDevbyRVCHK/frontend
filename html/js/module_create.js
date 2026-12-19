@@ -167,6 +167,7 @@ function click(event) {
             d3.select("#P"+tag).remove();
         }
     }
+    }
     else if (mode == "Change"){
         if (Math.pow(d3.select("#Circle").attr("cx")-event.x/rsz*sz, 2)+Math.pow(d3.select("#Circle").attr("cy")-event.y/rsz*sz, 2) >= Math.pow(d3.select("#Circle").attr("r"), 2)){
             mode = "Floor";

@@ -3,19 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <title>Звездная система #D11RA7</title>
+    <style>
+        .D0 {}
+        .D1 {filter: saturate(90%)}
+        .D2 {filter: saturate(80%)}
+        .D3 {filter: saturate(70%)}
+        .D4 {filter: saturate(60%)}
+        .D5 {filter: saturate(50%)}
+        .D6 {filter: saturate(40%)}
+        .D7 {filter: saturate(30%)}
+        .D8 {filter: saturate(20%)}
+        .D9 {filter: saturate(10%)}
+        .D10 {filter: saturate(0%)}
+    </style>
 </head>
 <body>
-<svg id="field" style="background-color: black">
+<svg id="field" style="background: black;">
   <g id="resourses"></g>
   <g id="scalable">
      <g id="PlanetsLayer"><g id="OrbitsLayer"></g></g>
      <g id="ShipsLayer"></g>
-   </g>
+     <g id="LabelLayer"></g>
+  </g>
   <g id="InterfaceLayer"></g>
 </svg>
 <!--<script src="js/React.min.js"></script>-->
 <script src="js/d3.v7.min.js"></script>
 <!--<script src="js/ReactFauxDOM.min.js"></script>-->
-<script src="js/script.js"></script>
+<script src="js/script_functions.js"></script>
+<script src="js/script_clear.js"></script>
+<!--<script src="js/script_functions.js"></script>-->
+<!--<script src="js/script.js"></script>-->
 </body>
 </html>
